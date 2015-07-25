@@ -1,8 +1,5 @@
 # [MarkdownPad faq](https://markdownpad.com/faq.html)
 1. [Can I use named anchors (also known as "internal links") in my Markdown document?](https://markdownpad.com/faq.html#markdown-namedanchors)
-
-
-StartFragment
 #### Can I use named anchors (also known as "internal links") in my Markdown document?
 > Named anchors allow you to click a link in a document and be taken to a different location within the same document.
 
@@ -50,5 +47,3 @@ So to put it all together, a document with named anchors might look like this:
     
 
   
-EndFragment
-
