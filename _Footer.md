@@ -1,0 +1,1 @@
+https://github.com/dublebuble/B2/wiki
