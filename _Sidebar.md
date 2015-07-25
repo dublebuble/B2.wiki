@@ -1,3 +1,3 @@
-Markdown
-* [MarkdownPad faq](https://markdownpad.com/faq.html)
-    1. [Named Anchors](http://markdownpad.com/faq.html#markdown-namedanchors)
+* Markdown
+  1. [MarkdownPad faq](https://markdownpad.com/faq.html)
+    - [named anchors or internal links](https://github.com/dublebuble/B2/wiki/named-anchors-or-internal-links)s)
